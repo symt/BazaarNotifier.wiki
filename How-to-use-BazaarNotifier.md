@@ -20,7 +20,7 @@ This is a table of the `/bn settings` command.
 
 - `/bn settings collection` - Toggles whether the crafting module should use the hypixel api to get your collections
 - `/bn settings crafting_length 15` - Changes the length of the crafting module to 15
-- `/bn crafting_display instant_sell` - Toggles on/off the instant_sell column of the crafting module
+- `/bn settings crafting_display instant_sell` - Toggles on/off the instant_sell column of the crafting module
 
 ## Common Issues
 
