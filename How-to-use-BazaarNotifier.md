@@ -1,8 +1,8 @@
 # BazaarNotifier
 Welcome to the BazaarNotifier wiki!
 
-Showcase of the mod: https://www.youtube.com/watch?v=2M9ad6wkVjY
-Latest release: https://github.com/symt/BazaarNotifier/releases/latest
+- Showcase of the mod: https://www.youtube.com/watch?v=2M9ad6wkVjY
+- Latest release: https://github.com/symt/BazaarNotifier/releases/latest
 
 ## Settings
 
